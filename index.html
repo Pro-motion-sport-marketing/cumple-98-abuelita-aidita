@@ -229,6 +229,7 @@ function build(){
   ['#dlAllHero', '#dlAllFoot'].forEach(q => $(q).href = ZIP_BASE + 'todas-las-fotos.zip');
   layout(); addEventListener('resize', debounce(layout, 120));
   spy();
+  if (location.hash){ const t = document.getElementById(location.hash.slice(1)); if (t) requestAnimationFrame(() => t.scrollIntoView()); }
 }
 
 /* Cuadrícula justificada: filas de altura pareja que respetan el orden */
