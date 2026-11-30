@@ -55,7 +55,7 @@ a{color:inherit}
 .nav-in{max-width:1400px;margin:0 auto;height:var(--navh);display:flex;align-items:center;gap:10px;padding:0 clamp(16px,4vw,48px)}
 .brand{font-family:var(--serif);font-weight:500;font-size:20px;white-space:nowrap;flex:none}
 .brand b{color:var(--rose);font-weight:700}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px 0;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.chips{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px 0;mask-image:linear-gradient(90deg,#000 92%,transparent)}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;padding:7px 12px;border-radius:999px;font-size:13px;color:var(--muted);text-decoration:none;transition:background .2s,color .2s}
 .chip:hover{color:var(--ink)}
@@ -63,6 +63,7 @@ a{color:inherit}
 .sel-toggle{flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid var(--ink)}
 .sel-toggle svg{width:16px;height:16px}
 .sel-toggle.on{background:var(--rose);border-color:var(--rose);color:#fff}
+@media (max-width:900px),(hover:none){.nav{background:#f5efe7;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media (max-width:640px){.brand{display:none}.sel-toggle span{display:none}.sel-toggle{padding:8px 10px}}
 
 /* ---------- Secciones ---------- */
@@ -227,7 +228,10 @@ function build(){
   });
   $('#totalTxt').textContent = total + ' fotos en ' + DATA.secciones.length + ' momentos';
   ['#dlAllHero', '#dlAllFoot'].forEach(q => $(q).href = ZIP_BASE + 'todas-las-fotos.zip');
-  layout(); addEventListener('resize', debounce(layout, 120));
+  layout();
+  // en el celular la barra del navegador cambia el alto al hacer scroll: solo recalcular si cambia el ancho
+  let lastW = innerWidth;
+  addEventListener('resize', debounce(() => { if (innerWidth !== lastW){ lastW = innerWidth; layout(); } }, 150));
   spy();
   if (location.hash){ const t = document.getElementById(location.hash.slice(1)); if (t) requestAnimationFrame(() => t.scrollIntoView()); }
 }
@@ -258,7 +262,9 @@ function spy(){
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting){
       document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.id === e.target.id));
-      const on = document.querySelector('.chip.on'); if (on) on.scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'});
+      // mover solo la tira del menú (horizontal), sin tocar el scroll de la página
+      const on = document.querySelector('.chip.on'), bar = $('#chips');
+      if (on) bar.scrollTo({left: on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2, behavior: 'smooth'});
     }
   }), {rootMargin: '-40% 0px -55% 0px'});
   document.querySelectorAll('.sec').forEach(s => io.observe(s));
