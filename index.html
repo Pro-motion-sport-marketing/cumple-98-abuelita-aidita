@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>98 años · Abuelita Aidita · Tarqui 2026</title>
+<meta name="description" content="Las fotos del cumpleaños 98 de la abuelita Aidita en Tarqui, 2026.">
+<meta property="og:title" content="98 años · Abuelita Aidita">
+<meta property="og:description" content="Las fotos del cumpleaños · Tarqui 2026">
+<meta property="og:image" content="fotos/web/familia-completa.jpg">
+<meta name="theme-color" content="#1b1613">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5efe7; --paper:#fbf8f3; --ink:#241c17; --muted:#7a6a5e; --line:#e4d8ca;
+  --rose:#b9785f; --rose-d:#9a5d46; --rose-soft:#f1dfd4; --dark:#1b1613;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+  --gap:6px; --navh:58px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--navh) + 12px)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit}
+
+/* ---------- Portada ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:var(--dark);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;animation:slowzoom 18s ease-out both}
+@keyframes slowzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.15) 0%,rgba(20,14,10,0) 35%,rgba(20,14,10,.55) 70%,rgba(20,14,10,.92) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,48px) clamp(28px,6vh,64px);color:#fff;display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,40px);align-items:end}
+.big98{font-family:var(--serif);font-weight:300;font-size:clamp(110px,22vw,300px);line-height:.78;letter-spacing:-.04em;color:#f3d9c9;text-shadow:0 8px 40px rgba(0,0,0,.35)}
+.hero-txt .kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;opacity:.85;margin-bottom:10px}
+.hero-txt h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5.4vw,72px);line-height:1;letter-spacing:-.01em}
+.hero-txt p{margin-top:12px;font-size:clamp(14px,1.4vw,17px);opacity:.88;max-width:520px;line-height:1.5}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;transition:transform .15s,background .2s,color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:var(--rose-soft)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-d)}
+.btn-line{border:1px solid var(--line);background:var(--paper)}
+.btn-line:hover{border-color:var(--rose);color:var(--rose-d)}
+@media (max-width:640px){.hero-in{grid-template-columns:1fr;gap:6px}.big98{font-size:120px}}
+
+/* ---------- Menú de secciones ---------- */
+.nav{position:sticky;top:0;z-index:30;background:rgba(245,239,231,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1400px;margin:0 auto;height:var(--navh);display:flex;align-items:center;gap:10px;padding:0 clamp(16px,4vw,48px)}
+.brand{font-family:var(--serif);font-weight:500;font-size:20px;white-space:nowrap;flex:none}
+.brand b{color:var(--rose);font-weight:700}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px 0;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:7px 12px;border-radius:999px;font-size:13px;color:var(--muted);text-decoration:none;transition:background .2s,color .2s}
+.chip:hover{color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff}
+.sel-toggle{flex:none;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid var(--ink)}
+.sel-toggle svg{width:16px;height:16px}
+.sel-toggle.on{background:var(--rose);border-color:var(--rose);color:#fff}
+@media (max-width:640px){.brand{display:none}.sel-toggle span{display:none}.sel-toggle{padding:8px 10px}}
+
+/* ---------- Secciones ---------- */
+main{max-width:1400px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(10px,2.5vw,48px) 120px}
+.sec{margin-bottom:clamp(48px,7vw,96px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin:0 6px 18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sec-num{font-family:var(--serif);font-size:14px;color:var(--rose);letter-spacing:.08em;margin-bottom:6px}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,48px);line-height:1.02;letter-spacing:-.01em}
+.sec-head p{color:var(--muted);margin-top:8px;font-size:15px;line-height:1.5}
+.sec-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.count{font-size:13px;color:var(--muted);margin-right:4px}
+.sel-all{display:none}
+body.selecting .sel-all{display:inline-flex}
+
+/* Cuadrícula justificada */
+.grid{display:flex;flex-wrap:wrap;gap:var(--gap)}
+.ph{position:relative;overflow:hidden;background:#e7ddd1;border-radius:3px;cursor:zoom-in;flex:none}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s;opacity:0}
+.ph img.ok{opacity:1}
+.ph:hover img{transform:scale(1.035)}
+.ph .dl1{position:absolute;right:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;opacity:0;transform:translateY(4px);transition:.2s;color:var(--ink)}
+.ph .dl1 svg{width:16px;height:16px}
+.ph:hover .dl1{opacity:1;transform:none}
+@media (hover:none){.ph .dl1{display:none}}
+.ph .chk{position:absolute;left:8px;top:8px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.25);display:none;place-items:center;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+.ph .chk svg{width:15px;height:15px;color:#fff;opacity:0}
+body.selecting .ph{cursor:pointer}
+body.selecting .ph .chk{display:grid}
+body.selecting .ph .dl1{display:none}
+.ph.sel .chk{background:var(--rose);border-color:var(--rose)}
+.ph.sel .chk svg{opacity:1}
+.ph.sel img{transform:scale(.9);border-radius:4px}
+.ph.sel{background:var(--rose-soft)}
+
+/* ---------- Barra de selección ---------- */
+.selbar{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:40;background:var(--dark);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:10px;box-shadow:0 12px 40px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1);width:max-content;max-width:calc(100vw - 24px)}
+body.selecting .selbar{transform:translate(-50%,0)}
+.selbar .n{font-size:14px;white-space:nowrap}
+.selbar .n b{font-size:16px}
+.selbar .btn{padding:10px 14px}
+.selbar .x{opacity:.7;padding:10px 12px;font-size:14px}
+.selbar .x:hover{opacity:1}
+@media (max-width:480px){.selbar{padding-left:14px;gap:4px}.selbar .btn span{display:none}}
+
+/* ---------- Visor ---------- */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(14,10,8,.97);display:none;flex-direction:column}
+.lb.open{display:flex}
+.lb-top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;color:#fff;gap:10px}
+.lb-top .info{font-size:13px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb-top .acts{display:flex;gap:8px;flex:none}
+.ibtn{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff;transition:background .2s}
+.ibtn:hover{background:rgba(255,255,255,.2)}
+.ibtn svg{width:20px;height:20px}
+.lb-stage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y}
+.lb-stage img{max-width:calc(100% - 24px);max-height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;transition:opacity .25s}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px}
+.lb-prev{left:14px}.lb-next{right:14px}
+@media (max-width:640px){.lb-nav{display:none}}
+.lb-bottom{padding:12px 16px max(16px,env(safe-area-inset-bottom));display:flex;justify-content:center}
+.lb .btn-light{background:#fff}
+
+/* ---------- Avisos / pie ---------- */
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-160%);z-index:80;background:#fff;color:var(--ink);border-radius:14px;padding:14px 18px;box-shadow:0 12px 40px rgba(0,0,0,.25);font-size:14px;transition:transform .3s;max-width:calc(100vw - 32px);min-width:260px}
+.toast.on{transform:translate(-50%,0)}
+.bar{height:5px;background:var(--line);border-radius:3px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rose);transition:width .2s}
+footer{text-align:center;padding:40px 16px 70px;color:var(--muted);font-size:13px;line-height:1.7;border-top:1px solid var(--line)}
+footer .f98{font-family:var(--serif);font-size:46px;color:var(--rose);line-height:1}
+</style>
+</head>
+<body>
+
+<header class="hero" id="inicio">
+  <img src="fotos/web/familia-completa.jpg" alt="Foto de toda la familia en el cumpleaños 98 de la abuelita Aidita" fetchpriority="high">
+  <div class="hero-in">
+    <div class="big98">98</div>
+    <div class="hero-txt">
+      <div class="kicker">Cumpleaños · Tarqui · 2026</div>
+      <h1>Abuelita Aidita</h1>
+      <p>Las fotos de su cumpleaños número 98: la familia completa, el pastel, la montañita, la piñata y la vaca loca.</p>
+      <div class="hero-btns">
+        <a class="btn btn-light" href="#familia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>Ver las fotos</a>
+        <a class="btn btn-ghost" id="dlAllHero" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Descargar todo</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="nav-in">
+    <div class="brand"><b>98</b> · Aidita</div>
+    <div class="chips" id="chips"></div>
+    <button class="sel-toggle" id="selToggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg><span>Seleccionar</span></button>
+  </div>
+</nav>
+
+<main id="main"></main>
+
+<footer>
+  <div class="f98">98</div>
+  Cumpleaños de la abuelita Aidita · Tarqui, 2026<br>
+  <span id="totalTxt"></span> · <a href="#" id="dlAllFoot">Descargar todas las fotos</a>
+</footer>
+
+<div class="selbar" id="selbar">
+  <div class="n"><b id="selN">0</b> seleccionadas</div>
+  <button class="btn btn-rose" id="selDl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg><span>Descargar selección</span></button>
+  <button class="x" id="selX">Cancelar</button>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visor de fotos">
+  <div class="lb-top">
+    <div class="info" id="lbInfo"></div>
+    <div class="acts">
+      <button class="ibtn" id="lbClose" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <button class="ibtn lb-nav lb-prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <img id="lbImg" alt="">
+    <button class="ibtn lb-nav lb-next" id="lbNext" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="lb-bottom">
+    <a class="btn btn-light" id="lbDl" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Descargar esta foto</a>
+  </div>
+</div>
+
+<div class="toast" id="toast"><div id="toastTxt"></div><div class="bar" id="toastBar" hidden><i id="toastFill"></i></div></div>
+
+<script type="application/json" id="datos">{"hero":{"n":"familia-completa","w":1800,"h":1125},"secciones":[{"id":"familia","t":"La foto de familia","d":"Las fotos grupales, con la abuelita en el centro de todo.","fotos":[{"n":"familia-completa","w":1800,"h":1125},{"n":"IMG_6672","w":480,"h":640},{"n":"IMG_6673","w":480,"h":640},{"n":"IMG_6674","w":480,"h":640},{"n":"IMG_6675","w":480,"h":640},{"n":"IMG_6676","w":480,"h":640},{"n":"IMG_6677","w":480,"h":640},{"n":"IMG_6678","w":480,"h":640},{"n":"IMG_6679","w":640,"h":480},{"n":"IMG_6680","w":480,"h":640},{"n":"IMG_6681","w":480,"h":640},{"n":"IMG_6682","w":480,"h":640},{"n":"IMG_6683","w":640,"h":480},{"n":"IMG_6684","w":640,"h":480},{"n":"IMG_6685","w":640,"h":480},{"n":"IMG_6686","w":640,"h":480},{"n":"IMG_6687","w":640,"h":480},{"n":"IMG_6688","w":640,"h":480},{"n":"IMG_6689","w":640,"h":480},{"n":"IMG_6690","w":480,"h":640},{"n":"IMG_6691","w":480,"h":640},{"n":"IMG_6692","w":480,"h":640},{"n":"IMG_6693","w":640,"h":480},{"n":"IMG_6694","w":640,"h":480},{"n":"IMG_6713","w":640,"h":480},{"n":"IMG_6714","w":480,"h":640},{"n":"IMG_6715","w":480,"h":640},{"n":"IMG_6982","w":480,"h":640},{"n":"IMG_6983","w":480,"h":640},{"n":"IMG_6984","w":480,"h":640},{"n":"IMG_6985","w":480,"h":640}]},{"id":"retratos","t":"Retratos","d":"La cumpleañera, sus nietos, sus bisnietos y los abrazos de la tarde.","fotos":[{"n":"IMG_6667","w":480,"h":640},{"n":"IMG_6668","w":480,"h":640},{"n":"IMG_6669","w":480,"h":640},{"n":"IMG_6670","w":480,"h":640},{"n":"IMG_6671","w":480,"h":640},{"n":"IMG_6695","w":480,"h":640},{"n":"IMG_6696","w":480,"h":640},{"n":"IMG_6697","w":480,"h":640},{"n":"IMG_6698","w":480,"h":640},{"n":"IMG_6699","w":480,"h":640},{"n":"IMG_6700","w":480,"h":640},{"n":"IMG_6701","w":480,"h":640},{"n":"IMG_6702","w":480,"h":640},{"n":"IMG_6703","w":480,"h":640},{"n":"IMG_6704","w":480,"h":640},{"n":"IMG_6705","w":480,"h":640},{"n":"IMG_6716","w":480,"h":640},{"n":"IMG_6717","w":480,"h":640},{"n":"IMG_6724","w":480,"h":640},{"n":"IMG_6725","w":480,"h":640},{"n":"IMG_6726","w":480,"h":640},{"n":"IMG_6727","w":480,"h":640},{"n":"IMG_6728","w":480,"h":640},{"n":"IMG_6729","w":480,"h":640},{"n":"IMG_6730","w":480,"h":640},{"n":"IMG_6731","w":480,"h":640},{"n":"IMG_6765","w":480,"h":640},{"n":"IMG_6766","w":480,"h":640},{"n":"IMG_6845","w":480,"h":640},{"n":"IMG_6846","w":480,"h":640},{"n":"IMG_6847","w":480,"h":640},{"n":"IMG_6848","w":480,"h":640},{"n":"IMG_6849","w":480,"h":640},{"n":"IMG_6850","w":480,"h":640},{"n":"IMG_6851","w":480,"h":640},{"n":"IMG_6852","w":480,"h":640},{"n":"IMG_6853","w":480,"h":640},{"n":"IMG_6854","w":480,"h":640},{"n":"IMG_6855","w":480,"h":640},{"n":"IMG_6856","w":480,"h":640},{"n":"IMG_6897","w":480,"h":640},{"n":"IMG_6971","w":480,"h":640},{"n":"IMG_6972","w":480,"h":640},{"n":"IMG_6973","w":480,"h":640},{"n":"IMG_6975","w":480,"h":640},{"n":"IMG_6976","w":480,"h":640},{"n":"IMG_6977","w":480,"h":640},{"n":"IMG_6978","w":480,"h":640},{"n":"IMG_6979","w":480,"h":640},{"n":"IMG_6980","w":480,"h":640},{"n":"IMG_6981","w":480,"h":640}]},{"id":"pastel","t":"El pastel","d":"La mesa servida, la vela del 98 y el pastel para repartir.","fotos":[{"n":"IMG_6898","w":480,"h":640},{"n":"IMG_6899","w":480,"h":640},{"n":"IMG_6900","w":480,"h":640},{"n":"IMG_6901","w":480,"h":640},{"n":"IMG_6902","w":480,"h":640},{"n":"IMG_6903","w":640,"h":480},{"n":"IMG_6904","w":640,"h":480},{"n":"IMG_6906","w":640,"h":480},{"n":"IMG_6989","w":480,"h":640},{"n":"IMG_6990","w":480,"h":640},{"n":"IMG_6991","w":480,"h":640},{"n":"IMG_6992","w":480,"h":640},{"n":"IMG_6993","w":480,"h":640}]},{"id":"cantar","t":"Cantando el Feliz Cumpleaños","d":"Todos alrededor de la mesa.","fotos":[{"n":"IMG_6907","w":640,"h":480},{"n":"IMG_6908","w":640,"h":480},{"n":"IMG_6909","w":640,"h":480},{"n":"IMG_6910","w":640,"h":480},{"n":"IMG_6912","w":480,"h":640},{"n":"IMG_6913","w":480,"h":640},{"n":"IMG_6914","w":480,"h":640}]},{"id":"vela","t":"Soplando la vela","d":"Con un poquito de ayuda de los bisnietos.","fotos":[{"n":"IMG_6915","w":480,"h":640},{"n":"IMG_6916","w":480,"h":640},{"n":"IMG_6917","w":480,"h":640},{"n":"IMG_6918","w":480,"h":640},{"n":"IMG_6919","w":480,"h":640},{"n":"IMG_6920","w":480,"h":640},{"n":"IMG_6921","w":480,"h":640},{"n":"IMG_6922","w":480,"h":640},{"n":"IMG_6923","w":480,"h":640},{"n":"IMG_6924","w":480,"h":640},{"n":"IMG_6925","w":480,"h":640},{"n":"IMG_6926","w":480,"h":640}]},{"id":"montanita","t":"La montañita de Tarqui","d":"Bajando en cartones por la loma de atrás de la casa.","fotos":[{"n":"IMG_6744","w":480,"h":640},{"n":"IMG_6745","w":480,"h":640},{"n":"IMG_6746","w":480,"h":640},{"n":"IMG_6759","w":480,"h":640},{"n":"IMG_6760","w":480,"h":640},{"n":"IMG_6761","w":480,"h":640},{"n":"IMG_6762","w":480,"h":640},{"n":"IMG_6763","w":480,"h":640},{"n":"IMG_6767","w":480,"h":640},{"n":"IMG_6768","w":480,"h":640},{"n":"IMG_6770","w":480,"h":640},{"n":"IMG_6771","w":480,"h":640},{"n":"IMG_6772","w":480,"h":640},{"n":"IMG_6773","w":480,"h":640},{"n":"IMG_6774","w":480,"h":640},{"n":"IMG_6775","w":480,"h":640},{"n":"IMG_6776","w":480,"h":640},{"n":"IMG_6777","w":480,"h":640},{"n":"IMG_6778","w":480,"h":640},{"n":"IMG_6781","w":480,"h":640},{"n":"IMG_6782","w":480,"h":640},{"n":"IMG_6783","w":480,"h":640},{"n":"IMG_6786","w":480,"h":640},{"n":"IMG_6787","w":480,"h":640},{"n":"IMG_6788","w":480,"h":640},{"n":"IMG_6792","w":480,"h":640},{"n":"IMG_6793","w":480,"h":640},{"n":"IMG_6794","w":480,"h":640},{"n":"IMG_6795","w":480,"h":640},{"n":"IMG_6796","w":480,"h":640},{"n":"IMG_6797","w":480,"h":640},{"n":"IMG_6798","w":480,"h":640},{"n":"IMG_6799","w":480,"h":640},{"n":"IMG_6800","w":480,"h":640},{"n":"IMG_6802","w":480,"h":640},{"n":"IMG_6803","w":480,"h":640},{"n":"IMG_6808","w":480,"h":640},{"n":"IMG_6809","w":480,"h":640},{"n":"IMG_6810","w":480,"h":640},{"n":"IMG_6811","w":480,"h":640},{"n":"IMG_6812","w":480,"h":640},{"n":"IMG_6813","w":480,"h":640},{"n":"IMG_6814","w":480,"h":640},{"n":"IMG_6815","w":480,"h":640},{"n":"IMG_6816","w":480,"h":640},{"n":"IMG_6817","w":480,"h":640},{"n":"IMG_6818","w":480,"h":640},{"n":"IMG_6819","w":480,"h":640},{"n":"IMG_6820","w":480,"h":640},{"n":"IMG_6823","w":480,"h":640},{"n":"IMG_6824","w":480,"h":640},{"n":"IMG_6825","w":480,"h":640},{"n":"IMG_6828","w":480,"h":640},{"n":"IMG_6829","w":480,"h":640},{"n":"IMG_6830","w":480,"h":640},{"n":"IMG_6857","w":480,"h":640},{"n":"IMG_6858","w":480,"h":640},{"n":"IMG_6859","w":480,"h":640}]},{"id":"willy","t":"El Fede con el Willy","d":"El Fede, el golden de la casa, y su gran amigo el Willy.","fotos":[{"n":"IMG_6736","w":480,"h":640},{"n":"IMG_6737","w":480,"h":640},{"n":"IMG_6958","w":480,"h":640},{"n":"IMG_6959","w":480,"h":640},{"n":"IMG_6960","w":480,"h":640},{"n":"IMG_6961","w":480,"h":640},{"n":"IMG_6962","w":480,"h":640},{"n":"IMG_6963","w":480,"h":640},{"n":"IMG_6964","w":480,"h":640},{"n":"IMG_6965","w":480,"h":640},{"n":"IMG_6966","w":480,"h":640},{"n":"IMG_6967","w":480,"h":640},{"n":"IMG_6968","w":480,"h":640},{"n":"IMG_6969","w":480,"h":640},{"n":"IMG_6970","w":480,"h":640}]},{"id":"chiquito","t":"El más chiquito de la familia","d":"En brazos del Willy, recorriendo la casa.","fotos":[{"n":"IMG_6751","w":480,"h":640},{"n":"IMG_6752","w":480,"h":640},{"n":"IMG_6753","w":480,"h":640},{"n":"IMG_6754","w":480,"h":640},{"n":"IMG_6755","w":480,"h":640},{"n":"IMG_6756","w":480,"h":640},{"n":"IMG_6757","w":480,"h":640},{"n":"IMG_6758","w":480,"h":640},{"n":"IMG_6806","w":480,"h":640},{"n":"IMG_6807","w":480,"h":640},{"n":"IMG_6831","w":480,"h":640},{"n":"IMG_6832","w":480,"h":640},{"n":"IMG_6833","w":480,"h":640},{"n":"IMG_6834","w":480,"h":640},{"n":"IMG_6835","w":480,"h":640},{"n":"IMG_6836","w":480,"h":640},{"n":"IMG_6837","w":480,"h":640},{"n":"IMG_6838","w":480,"h":640},{"n":"IMG_6839","w":480,"h":640},{"n":"IMG_6840","w":480,"h":640},{"n":"IMG_6841","w":480,"h":640},{"n":"IMG_6842","w":480,"h":640},{"n":"IMG_6843","w":480,"h":640},{"n":"IMG_6844","w":480,"h":640}]},{"id":"pinata","t":"La piñata","d":"Caramelos, fundas de Feliz Cumpleaños y mucha emoción.","fotos":[{"n":"IMG_6861","w":480,"h":640},{"n":"IMG_6862","w":480,"h":640},{"n":"IMG_6863","w":480,"h":640},{"n":"IMG_6864","w":480,"h":640},{"n":"IMG_6865","w":480,"h":640},{"n":"IMG_6866","w":480,"h":640},{"n":"IMG_6867","w":480,"h":640},{"n":"IMG_6868","w":480,"h":640},{"n":"IMG_6869","w":480,"h":640},{"n":"IMG_6870","w":480,"h":640},{"n":"IMG_6871","w":480,"h":640},{"n":"IMG_6872","w":480,"h":640},{"n":"IMG_6873","w":480,"h":640},{"n":"IMG_6874","w":480,"h":640},{"n":"IMG_6875","w":480,"h":640},{"n":"IMG_6876","w":480,"h":640},{"n":"IMG_6877","w":480,"h":640},{"n":"IMG_6878","w":480,"h":640},{"n":"IMG_6880","w":480,"h":640},{"n":"IMG_6881","w":480,"h":640},{"n":"IMG_6886","w":480,"h":640},{"n":"IMG_6888","w":480,"h":640},{"n":"IMG_6891","w":480,"h":640},{"n":"IMG_6892","w":480,"h":640},{"n":"IMG_6893","w":480,"h":640},{"n":"IMG_6895","w":480,"h":640},{"n":"IMG_6896","w":480,"h":640}]},{"id":"vaca","t":"La vaca loca","d":"La vaquita con fuegos artificiales que armamos entre todos.","fotos":[{"n":"IMG_6927","w":480,"h":640},{"n":"IMG_6928","w":480,"h":640},{"n":"IMG_6929","w":480,"h":640},{"n":"IMG_6930","w":480,"h":640},{"n":"IMG_6931","w":480,"h":640},{"n":"IMG_6932","w":480,"h":640},{"n":"IMG_6933","w":480,"h":640},{"n":"IMG_6934","w":480,"h":640},{"n":"IMG_6935","w":480,"h":640},{"n":"IMG_6936","w":480,"h":640},{"n":"IMG_6937","w":480,"h":640},{"n":"IMG_6938","w":480,"h":640},{"n":"IMG_6939","w":480,"h":640},{"n":"IMG_6940","w":480,"h":640},{"n":"IMG_6941","w":480,"h":640},{"n":"IMG_6942","w":480,"h":640},{"n":"IMG_6943","w":480,"h":640},{"n":"IMG_6944","w":480,"h":640},{"n":"IMG_6945","w":480,"h":640},{"n":"IMG_6946","w":480,"h":640},{"n":"IMG_6947","w":480,"h":640},{"n":"IMG_6948","w":480,"h":640},{"n":"IMG_6949","w":480,"h":640},{"n":"IMG_6950","w":480,"h":640},{"n":"IMG_6951","w":480,"h":640},{"n":"IMG_6952","w":480,"h":640},{"n":"IMG_6954","w":480,"h":640},{"n":"IMG_6955","w":480,"h":640},{"n":"IMG_6956","w":480,"h":640},{"n":"IMG_6957","w":480,"h":640}]},{"id":"momentos","t":"Momentos de la tarde","d":"Lo que pasó entre foto y foto.","fotos":[{"n":"IMG_6665","w":480,"h":640},{"n":"IMG_6666","w":480,"h":640},{"n":"IMG_6718","w":480,"h":640},{"n":"IMG_6719","w":480,"h":640},{"n":"IMG_6720","w":480,"h":640},{"n":"IMG_6721","w":480,"h":640},{"n":"IMG_6722","w":480,"h":640},{"n":"IMG_6723","w":480,"h":640},{"n":"IMG_6732 2","w":480,"h":640},{"n":"IMG_6733 2","w":480,"h":640},{"n":"IMG_6734 2","w":480,"h":640},{"n":"IMG_6735","w":480,"h":640},{"n":"IMG_6739","w":480,"h":640},{"n":"IMG_6740","w":480,"h":640},{"n":"IMG_6741","w":480,"h":640},{"n":"IMG_6742","w":480,"h":640},{"n":"IMG_6743","w":480,"h":640},{"n":"IMG_6986","w":480,"h":640},{"n":"IMG_6987","w":480,"h":640}]}]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const ZIP_BASE = "https://github.com/Pro-motion-sport-marketing/cumple-98-abuelita-aidita/releases/download/fotos/";   // descargas por sección y total (archivos ZIP)
+const ICON_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>';
+const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>';
+let DATA, FLAT = [], selected = new Set(), lbIdx = -1;
+const $ = s => document.querySelector(s);
+const fname = n => n === 'familia-completa' ? 'Familia-completa-98-Aidita.jpg' : n + '.jpg';
+
+DATA = JSON.parse(document.getElementById('datos').textContent); build();
+
+function build(){
+  const main = $('#main'), chips = $('#chips');
+  let total = 0;
+  DATA.secciones.forEach((s, si) => {
+    total += s.fotos.length;
+    const a = document.createElement('a'); a.className = 'chip'; a.href = '#' + s.id; a.textContent = s.t; a.dataset.id = s.id; chips.appendChild(a);
+    const sec = document.createElement('section'); sec.className = 'sec'; sec.id = s.id;
+    sec.innerHTML = `<div class="sec-head"><div><div class="sec-num">${String(si+1).padStart(2,'0')}</div><h2>${s.t}</h2>${s.d ? `<p>${s.d}</p>` : ''}</div>
+      <div class="sec-actions"><span class="count">${s.fotos.length} fotos</span>
+      <button class="btn btn-line sel-all" data-sec="${si}">Seleccionar todas</button>
+      <a class="btn btn-line" href="${ZIP_BASE}seccion-${s.id}.zip">${ICON_DL}Descargar esta sección</a></div></div><div class="grid"></div>`;
+    const grid = sec.querySelector('.grid');
+    s.fotos.forEach(f => {
+      const i = FLAT.length; FLAT.push({...f, sec: s.t, si});
+      const el = document.createElement('div'); el.className = 'ph'; el.dataset.i = i;
+      el.innerHTML = `<img loading="lazy" decoding="async" src="fotos/thumb/${f.n}.jpg" alt="${s.t}, foto ${i+1}" onload="this.classList.add('ok')">
+        <span class="chk">${ICON_OK}</span><a class="dl1" href="fotos/full/${f.n}.jpg" download="${fname(f.n)}" aria-label="Descargar">${ICON_DL}</a>`;
+      grid.appendChild(el);
+    });
+    main.appendChild(sec);
+  });
+  $('#totalTxt').textContent = total + ' fotos en ' + DATA.secciones.length + ' momentos';
+  ['#dlAllHero', '#dlAllFoot'].forEach(q => $(q).href = ZIP_BASE + 'todas-las-fotos.zip');
+  layout(); addEventListener('resize', debounce(layout, 120));
+  spy();
+}
+
+/* Cuadrícula justificada: filas de altura pareja que respetan el orden */
+function layout(){
+  const W = innerWidth, target = W < 520 ? 150 : W < 900 ? 200 : 260, gap = 6;
+  document.querySelectorAll('.grid').forEach(grid => {
+    const width = grid.clientWidth, items = [...grid.children];
+    let row = [], sum = 0;
+    const flush = (last) => {
+      const h = last ? Math.min(target, (width - gap*(row.length-1)) / sum) : (width - gap*(row.length-1)) / sum;
+      row.forEach(it => { it.el.style.width = Math.floor(it.r * h) + 'px'; it.el.style.height = Math.floor(h) + 'px'; });
+      row = []; sum = 0;
+    };
+    items.forEach(el => {
+      const f = FLAT[el.dataset.i], r = f.w / f.h;
+      row.push({el, r}); sum += r;
+      if (sum * target + gap*(row.length-1) >= width) flush(false);
+    });
+    if (row.length) flush(true);
+  });
+}
+function debounce(fn, t){ let k; return () => { clearTimeout(k); k = setTimeout(fn, t); }; }
+
+/* Menú que marca la sección visible */
+function spy(){
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){
+      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.id === e.target.id));
+      const on = document.querySelector('.chip.on'); if (on) on.scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'});
+    }
+  }), {rootMargin: '-40% 0px -55% 0px'});
+  document.querySelectorAll('.sec').forEach(s => io.observe(s));
+}
+
+/* Clics en fotos: abrir visor o seleccionar */
+document.addEventListener('click', e => {
+  if (e.target.closest('.dl1')) return;
+  const ph = e.target.closest('.ph');
+  if (ph){ const i = +ph.dataset.i; document.body.classList.contains('selecting') ? toggle(i, ph) : openLb(i); return; }
+  const sa = e.target.closest('.sel-all');
+  if (sa){ const si = +sa.dataset.sec; const idx = FLAT.map((f,i) => f.si === si ? i : -1).filter(i => i >= 0);
+    const all = idx.every(i => selected.has(i)); idx.forEach(i => { all ? selected.delete(i) : selected.add(i); document.querySelector(`.ph[data-i="${i}"]`).classList.toggle('sel', !all); });
+    sa.textContent = all ? 'Seleccionar todas' : 'Quitar selección'; upd(); }
+});
+function toggle(i, el){ selected.has(i) ? selected.delete(i) : selected.add(i); el.classList.toggle('sel'); upd(); }
+function upd(){ $('#selN').textContent = selected.size; }
+function setSel(on){
+  document.body.classList.toggle('selecting', on); $('#selToggle').classList.toggle('on', on); $('#selToggle').setAttribute('aria-pressed', on);
+  if (!on){ selected.clear(); document.querySelectorAll('.ph.sel').forEach(p => p.classList.remove('sel')); document.querySelectorAll('.sel-all').forEach(b => b.textContent = 'Seleccionar todas'); upd(); }
+  else toast('Toca las fotos que quieras y luego «Descargar selección».', 2600);
+}
+$('#selToggle').onclick = () => setSel(!document.body.classList.contains('selecting'));
+$('#selX').onclick = () => setSel(false);
+
+/* Descargar selección como ZIP armado en el navegador */
+$('#selDl').onclick = async () => {
+  if (!selected.size) return toast('Primero toca las fotos que quieres.', 2200);
+  const list = [...selected].sort((a,b) => a-b);
+  if (list.length === 1){ const f = FLAT[list[0]]; const a = document.createElement('a'); a.href = 'fotos/full/' + f.n + '.jpg'; a.download = fname(f.n); a.click(); return; }
+  const zip = new JSZip(); let done = 0;
+  toast(`Preparando ${list.length} fotos…`, 0, true);
+  try{
+    for (const i of list){
+      const f = FLAT[i]; const b = await fetch('fotos/full/' + f.n + '.jpg').then(r => r.blob());
+      zip.file(f.sec + '/' + fname(f.n), b); done++; prog(done / list.length * .9, `Preparando ${done} de ${list.length} fotos…`);
+    }
+    const blob = await zip.generateAsync({type:'blob', compression:'STORE'}, m => prog(.9 + m.percent/1000));
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `Cumple-98-Aidita-${list.length}-fotos.zip`; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    toast('Listo. Tu descarga empezó.', 2600);
+  }catch(err){ toast('No se pudo armar el archivo. Prueba con menos fotos o descarga la sección completa.', 4000); }
+};
+
+/* Visor */
+const lb = $('#lb'), lbImg = $('#lbImg');
+function openLb(i){ lbIdx = i; showLb(); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
+function showLb(){
+  const f = FLAT[lbIdx]; lbImg.style.opacity = .3;
+  const im = new Image(); im.onload = () => { lbImg.src = im.src; lbImg.style.opacity = 1; }; im.src = 'fotos/web/' + f.n + '.jpg';
+  $('#lbInfo').textContent = `${f.sec} · ${lbIdx+1} de ${FLAT.length}`;
+  $('#lbDl').href = 'fotos/full/' + f.n + '.jpg'; $('#lbDl').setAttribute('download', fname(f.n));
+  [lbIdx-1, lbIdx+1].forEach(j => { if (FLAT[j]) (new Image()).src = 'fotos/web/' + FLAT[j].n + '.jpg'; });
+}
+function step(d){ lbIdx = (lbIdx + d + FLAT.length) % FLAT.length; showLb(); }
+$('#lbClose').onclick = closeLb; $('#lbPrev').onclick = () => step(-1); $('#lbNext').onclick = () => step(1);
+$('#lbStage').addEventListener('click', e => { if (e.target.id === 'lbStage') closeLb(); });
+addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+let tx = null;
+$('#lbStage').addEventListener('touchstart', e => tx = e.touches[0].clientX, {passive:true});
+$('#lbStage').addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 45) step(dx < 0 ? 1 : -1); tx = null; });
+
+/* Avisos */
+let tk;
+function toast(msg, ms, bar){ $('#toastTxt').textContent = msg; $('#toastBar').hidden = !bar; if (bar) $('#toastFill').style.width = '0'; $('#toast').classList.add('on'); clearTimeout(tk); if (ms) tk = setTimeout(() => $('#toast').classList.remove('on'), ms); }
+function prog(p, msg){ $('#toastFill').style.width = Math.round(p*100) + '%'; if (msg) $('#toastTxt').textContent = msg; }
+</script>
+</body>
+</html>
